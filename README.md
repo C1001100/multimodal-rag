@@ -1,7 +1,5 @@
 # MultiModal RAG
 
-[![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 一个支持文本和图像的多模态检索增强生成（RAG）系统。能够基于用户问题，从文本知识库和图像库中检索相关信息，并生成回答。
 
