@@ -123,7 +123,7 @@ Final Response
 - 优化推理速度
 
 ## 📄 许可证
-MIT License
+See the [LICENSE](LICENSE) file for details.
 
 ## 🙏 致谢
 
